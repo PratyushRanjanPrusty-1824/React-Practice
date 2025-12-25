@@ -1,17 +1,18 @@
-import React from 'react';
-import Card from './components./card';
+import React from 'react'
+import Card from './components/card'
+import Navbar from './components/navbar'
 
 const App = () => {
-  return (
-    <div>
-      <div className='card'>
-        <h1>Pratyush Prusty</h1>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit, labore.
-        </p>
-      </div>
-      {Card()}
-    </div>
-  )
+    return (
+        <div>
+            <div class='card'>
+                <Card />
+                <Card />
+            </div>
+            <Navbar />
+            <Navbar />
+        </div>
+    )
 }
 
-export default App;
+export default App
