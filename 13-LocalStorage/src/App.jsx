@@ -13,7 +13,7 @@ const App = () => {
     age:21,
     city:'Titilagarh'
   }
-  localStorage.setItem('user', JSON.stringify(Mallick)) // As local storage stores string and not object , so we have to convert the object types to string types, to store in the localStorage.
+  localStorage.setItem('Mallick', JSON.stringify(Mallick)) // As local storage stores string and not object , so we have to convert the object types to string types, to store in the localStorage.
   const Mallick1 = JSON.parse(localStorage.getItem('Mallick'))
   console.log(Mallick1)
   return (
