@@ -21,7 +21,7 @@ const App = () => {
 
   //3. 
   const getData = async () => {
-    const response = await axios.get('https://picsum.photos.v2/list')
+    const response = await axios.get('httbps://picsum.photos.v2/list')
     setData(response.data)
   }
   return (
