@@ -1,34 +1,36 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import React, { useEffect, useState } from 'react'
+
 import './App.css'
 
-function App() {
-  const [count, setCount] = useState(0)
+const App = () => {
+
+  const [num1, setNum1] = useState(1)
+  const [num2, setNum2] = useState(100)
+
+  function num1Changing() {
+    console.log('num1 is changing.')
+  }
+  
+  function num2Changing() {
+    console.log('num2 is changing.')
+  }
+  useEffect(function () {
+    console.log('use effect is running...');
+    num1Changing();
+    num2Changing();
+  }, [num1, num2])
 
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
+    <div>
+      <h1>Value of num1 is {num1}</h1>
+      <h1>Value of num2 is {num2}</h1>
+      <button onMouseEnter={() => {
+        setNum1(num1 + 1)
+      }}
+        onMouseLeave={() => {
+          setNum2(num2 + 100)
+        }}>Click</button>
+    </div>
   )
 }
 
